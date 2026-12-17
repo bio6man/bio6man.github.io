@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>米渃影视_影视制作公司推荐_微电影广告片拍摄</title>
+<meta name="description" content="米渃影视专注微电影、广告片与短视频制作，提供从创意策划到后期母版的全流程影视制作服务，累计交付八百余部作品，服务品牌三十六家。">
+<meta name="keywords" content="米渃影视,影视制作公司,微电影制作,广告片拍摄,短视频制作">
+<link rel="canonical" href="https://www.miruofilm.example/">
+<meta property="og:title" content="米渃影视_影视制作公司推荐_微电影广告片拍摄">
+<meta property="og:description" content="米渃影视专注微电影、广告片与短视频制作，提供从创意策划到后期母版的全流程影视制作服务。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#1f5f8b;
+  --primary-dark:#123b58;
+  --accent:#e0724a;
+  --accent-soft:#f6d9cd;
+  --bg:#f4f7fa;
+  --surface:#ffffff;
+  --surface-2:#e9eff5;
+  --ink:#1a2430;
+  --ink-soft:#4a5a6b;
+  --line:#d3dde6;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(18,59,88,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--primary-dark)}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem);color:var(--primary-dark)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.2rem;color:var(--primary-dark);letter-spacing:.04em}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+  flex:0 0 auto;
+}
+.logo span.small{font-size:.7rem;font-weight:600;color:var(--ink-soft);display:block;letter-spacing:.12em}
+.nav-toggle{
+  display:none;background:var(--surface-2);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--primary-dark);
+}
+.site-nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a.active{background:var(--surface-2);color:var(--primary-dark);text-decoration:none}
+.site-nav a.active{box-shadow:inset 0 -2px 0 var(--accent)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(150deg,#0f2f48 0%,#1f5f8b 48%,#2f7fae 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(224,114,74,.42),transparent 46%),
+    radial-gradient(circle at 8% 88%,rgba(255,255,255,.16),transparent 40%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.6rem}
+.hero h1{font-size:clamp(1.75rem,4.2vw,3rem);margin-bottom:.6em;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd7c4}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#dcebf6;max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(224,114,74,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(224,114,74,.5);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:.9rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:#ffd7c4}
+.hero-stats span{font-size:.8rem;color:#c9dcea}
+.hero-media{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.32)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.18em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-soft);margin-bottom:0}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9cbd9}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--primary-dark);
+  background:var(--surface-2);border-radius:999px;padding:.18rem .66rem;align-self:flex-start;
+}
+.card-body h3{margin:0;font-size:1.08rem}
+.card-body p{color:var(--ink-soft);font-size:.93rem;margin:0}
+.card-meta{
+  margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);
+  display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.84rem;color:var(--ink-soft);
+}
+.like-btn{
+  background:var(--surface-2);border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .8rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;transition:background .2s,color .2s,transform .15s;
+}
+.like-btn:hover{background:var(--accent-soft);color:var(--primary-dark)}
+.like-btn.liked{background:var(--accent);color:#fff;border-color:var(--accent)}
+.like-btn.liked:hover{background:#c85f39;color:#fff}
+
+/* about */
+.about{background:var(--surface)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.check-list li{position:relative;padding-left:1.9rem;color:var(--ink-soft);font-size:.96rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.25rem;height:1.25rem;border-radius:50%;
+  background:var(--primary);color:#fff;font-size:.72rem;
+  display:grid;place-items:center;line-height:1;
+}
+
+/* filter */
+.filter-panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;margin-bottom:1.6rem}
+.filter-row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between}
+.search-box{position:relative;flex:1 1 240px;max-width:340px}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;font-family:inherit;background:var(--bg);color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(31,95,139,.15)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:var(--surface-2);border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .9rem;font-size:.86rem;font-weight:600;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;transition:all .2s;
+}
+.chip:hover{background:var(--accent-soft);color:var(--primary-dark)}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.no-result{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);
+  background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.3rem;display:grid;grid-template-columns:7.6rem 1fr;gap:1.1rem;align-items:start;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#b9cbd9;box-shadow:var(--shadow)}
+.news-date{
+  background:var(--primary-dark);color:#fff;border-radius:10px;text-align:center;padding:.5rem .3rem;
+}
+.news-date strong{display:block;font-size:1.35rem;line-height:1.2}
+.news-date span{font-size:.74rem;color:#bcd2e2}
+.news-item h3{font-size:1.05rem;margin-bottom:.3rem}
+.news-item p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.reveal-btn{
+  margin-top:.6rem;background:transparent;border:none;color:var(--primary);font-weight:700;
+  font-size:.86rem;cursor:pointer;padding:0;font-family:inherit;
+}
+.reveal-btn:hover{text-decoration:underline}
+.news-more{display:none;margin-top:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);color:var(--ink-soft);font-size:.9rem}
+.news-more.open{display:block}
+
+/* faq */
+.faq{background:var(--surface)}
+.faq-list{display:grid;gap:.8rem;max-width:56rem}
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--bg)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 3rem 1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--primary-dark);
+  font-family:inherit;position:relative;
+}
+.faq-q::after{
+  content:"＋";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  color:var(--accent);font-weight:700;transition:transform .2s;
+}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{max-height:16rem;padding-bottom:1.1rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary));
+  color:#fff;border-radius:var(--radius);padding:2.2rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;margin:2.6rem 0;
+}
+.cta-band h2{color:#fff;margin-bottom:.4em}
+.cta-band p{color:#d6e6f2;margin:0}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+
+/* footer */
+.site-footer{background:#101d28;color:#b6c6d3;padding:2.6rem 0 1.4rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#b6c6d3}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#8a9cab;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(18,59,88,.32);
+  opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:opacity .25s,transform .25s,background .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--accent)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:90;
+  background:#101d28;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 10px 26px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  max-width:calc(100% - 2rem);text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr;text-align:left}
+  .cta-actions{justify-content:flex-start}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .site-nav.open{max-height:26rem}
+  .site-nav ul{flex-direction:column;padding:.6rem .8rem 1rem;gap:.1rem}
+  .site-nav a{padding:.65rem .9rem}
+  .header-inner{position:relative}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem}
+  .news-item{grid-template-columns:1fr}
+  .news-date{display:flex;align-items:center;gap:.6rem;padding:.4rem .8rem;text-align:left}
+  .news-date strong{font-size:1.1rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  section{padding:2.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="米渃影视 首页">
+      <span class="logo-mark" aria-hidden="true">米渃</span>
+      <span>米渃影视<span class="small">MIRUO PICTURES</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="siteNav" aria-expanded="false" aria-label="展开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#services">服务能力</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">米渃影视，把每一个创意拍成<em>能被记住的画面</em></h1>
+        <p class="lead">米渃影视是一家以内容为核心的影视制作公司，业务覆盖微电影制作、广告片拍摄、品牌短视频、纪录片与产品影像。我们坚持前期策划、拍摄执行、后期母版一体化交付，让品牌故事在镜头里自然生长。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品案例</a>
+          <a class="btn btn-ghost" href="#contact">预约拍摄档期</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>820+</strong><span>累计交付成片</span></div>
+          <div><strong>36</strong><span>长期合作品牌</span></div>
+          <div><strong>72h</strong><span>紧急项目响应</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=70" alt="米渃影视摄制组在片场架设摄影机与灯光，为品牌广告片拍摄做准备" width="1200" height="900" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Services</span>
+        <h2 id="servicesTitle">米渃影视的服务能力</h2>
+        <p>从一句口头想法到一条可投放的成片，米渃影视用清晰的流程把不确定的创意变成可控的交付。以下四类项目，是我们最常承接也最擅长的方向。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="摄影指导在电影摄影机旁调整机位，用于米渃影视微电影制作现场" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">微电影制作</span>
+            <h3>微电影与剧情短片</h3>
+            <p>以完整叙事结构承载品牌主张，从分镜脚本、演员遴选到场景搭建，米渃影视擅长在有限预算里做出有情绪张力的故事。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="广告片拍摄现场灯光与反光板布光，呈现米渃影视商业广告制作流程" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">广告片拍摄</span>
+            <h3>商业广告片拍摄</h3>
+            <p>TVC、产品短片与品牌形象片，米渃影视配备稳定器、轨道、航拍与专业灯光组，满足从棚拍到实景的多种拍摄需求。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&w=800&q=70" alt="后期调色师在剪辑台前处理影视素材，对应米渃影视后期制作环节" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">后期制作</span>
+            <h3>后期与母版交付</h3>
+            <p>剪辑、调色、音效、字幕与多版本适配由同一团队完成，米渃影视最终交付横竖屏双母版，减少跨平台二次返工。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=70" alt="短视频拍摄团队在拍摄竖屏内容，展示米渃影视短视频制作服务" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">短视频制作</span>
+            <h3>品牌短视频与内容栏目</h3>
+            <p>面向社媒平台的高频内容，米渃影视提供可复用的栏目模板与批量排产机制，让内容更新节奏稳定可控。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=70" alt="户外纪实拍摄场景与手持摄影设备，用于米渃影视纪录片项目" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">纪录片</span>
+            <h3>纪实与人物纪录</h3>
+            <p>纪录片项目强调真实与克制，米渃影视采用轻量化设备记录人物生活细节，保留现场呼吸感与时间痕迹。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="导演与客户在片场监视器前沟通创意，体现米渃影视影视策划服务" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">影视策划</span>
+            <h3>创意策划与脚本开发</h3>
+            <p>米渃影视的前期策划团队负责创意提案、脚本撰写与分镜绘制，在开拍前就把镜头语言与传播目标对齐。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS with filter -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Portfolio</span>
+        <h2 id="worksTitle">米渃影视作品案例库</h2>
+        <p>你可以按类型或关键词筛选米渃影视的代表项目。每个案例都标注了成片时长、投放平台与核心创意点，方便合作方快速判断风格是否匹配。</p>
+      </div>
+
+      <div class="filter-panel">
+        <div class="filter-row">
+          <div class="search-box">
+            <label for="workSearch" style="position:absolute;left:-9999px">搜索作品案例</label>
+            <input id="workSearch" type="search" placeholder="搜索案例，如“美妆”“春节”“纪录片”" autocomplete="off">
+          </div>
+          <div class="chips" id="workChips" role="group" aria-label="作品类型筛选">
+            <button class="chip active" data-filter="all" type="button">全部</button>
+            <button class="chip" data-filter="微电影" type="button">微电影</button>
+            <button class="chip" data-filter="广告片" type="button">广告片</button>
+            <button class="chip" data-filter="短视频" type="button">短视频</button>
+            <button class="chip" data-filter="纪录片" type="button">纪录片</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-cat="微电影" data-keywords="美妆 女性 成长 冬日 品牌故事">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=70" alt="美妆微电影拍摄场景，模特在柔光下试妆，为米渃影视冬日品牌故事" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">微电影</span>
+            <h3>《她的一天》美妆品牌微电影</h3>
+            <p>以一天中的四个时刻串联女性自我认同，米渃影视用自然光与浅景深塑造柔和质感，成片 6 分 40 秒。</p>
+            <div class="card-meta">
+              <span>2026 · 6 分 40 秒</span>
+              <button class="like-btn" type="button" data-likes="128">👍 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="广告片" data-keywords="春节 团圆 食品 年货 品牌形象">
+          <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=800&q=70" alt="春节团圆饭桌场景拍摄，暖色调灯光，用于米渃影视年货广告片拍摄" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">广告片</span>
+            <h3>《回家吃饭》年货节广告片</h3>
+            <p>聚焦春节团圆的一桌饭，米渃影视在实景民居搭景拍摄，以暖调与手部特写强化产品记忆点。</p>
+            <div class="card-meta">
+              <span>2026 · 60 秒</span>
+              <button class="like-btn" type="button" data-likes="214">👍 214</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="短视频" data-keywords="咖啡 街区 城市 生活方式 探店">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=70" alt="城市街区咖啡店短视频拍摄，手冲咖啡特写，米渃影视生活方式内容" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">短视频</span>
+            <h3>咖啡街区系列短视频</h3>
+            <p>每集 45 秒的竖屏内容，米渃影视用固定机位与移动跟拍交替，建立可长期更新的栏目节奏。</p>
+            <div class="card-meta">
+              <span>2026 · 12 集</span>
+              <button class="like-btn" type="button" data-likes="96">👍 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片" data-keywords="手艺人 工艺 传承 匠人 纪实">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=70" alt="传统工艺手艺人工作台纪实拍摄，米渃影视纪录片项目现场" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">纪录片</span>
+            <h3>《手上功夫》匠人纪录短片</h3>
+            <p>连续跟拍两周记录三位手艺人的日常，米渃影视以环境声与长镜头保留工艺的真实质感。</p>
+            <div class="card-meta">
+              <span>2026 · 18 分钟</span>
+              <button class="like-btn" type="button" data-likes="87">👍 87</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="广告片" data-keywords="科技 产品 汽车 新品发布 三维">
+          <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=800&q=70" alt="汽车广告片拍摄，车辆在道路上行驶的跟拍镜头，米渃影视产品广告制作" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">广告片</span>
+            <h3>新能源汽车新品发布片</h3>
+            <p>结合跟拍车与棚内三维合成，米渃影视完成车辆外观与内饰细节的双线叙事，适配发布会大屏播放。</p>
+            <div class="card-meta">
+              <span>2026 · 90 秒</span>
+              <button class="like-btn" type="button" data-likes="173">👍 173</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="微电影" data-keywords="毕业 青春 校园 情感 故事">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=70" alt="校园林荫道拍摄青春题材微电影，米渃影视校园故事短片" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">微电影</span>
+            <h3>《夏天的最后一次放学》</h3>
+            <p>校园青春题材微电影，米渃影视采用胶片感调色与自然对白，让情绪在安静的校园空镜里累积。</p>
+            <div class="card-meta">
+              <span>2026 · 9 分钟</span>
+              <button class="like-btn" type="button" data-likes="142">👍 142</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="短视频" data-keywords="健身 运动 训练 器械 打卡">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=70" alt="健身房训练场景短视频拍摄，米渃影视运动品牌内容制作" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">短视频</span>
+            <h3>运动品牌训练打卡系列</h3>
+            <p>米渃影视以高速快门与低角度跟拍突出动作力量感，单条内容同时适配横屏与竖屏投放。</p>
+            <div class="card-meta">
+              <span>2026 · 8 集</span>
+              <button class="like-btn" type="button" data-likes="61">👍 61</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片" data-keywords="村落 风物 旅行 地理 四季">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="山谷清晨雾气中的村落航拍，米渃影视风物纪录片拍摄画面" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">纪录片</span>
+            <h3>《山谷四季》风物纪录</h3>
+            <p>米渃影视用四季四次进山完成素材采集，航拍与地面机位结合，记录同一片山谷的变化。</p>
+            <div class="card-meta">
+              <span>2026 · 24 分钟</span>
+              <button class="like-btn" type="button" data-likes="119">👍 119</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" hidden>没有找到匹配的案例，试试更换关键词或选择“全部”。</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about-grid">
+      <div class="about-media">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="米渃影视团队在制作间讨论分镜与拍摄计划，展示影视制作工作场景" width="900" height="560" loading="lazy">
+      </div>
+      <div>
+        <span class="eyebrow">About Mirror</span>
+        <h2 id="aboutTitle">关于米渃影视：把专业藏在细节里</h2>
+        <p>米渃影视成立于内容需求快速增长的年代，团队由导演、摄影指导、制片与后期调色师组成。我们相信影视制作不是一次性的拍摄动作，而是一整套可复用的方法论：前期把需求拆清楚，中期把画面拍准确，后期把版本交完整。</p>
+        <p>在米渃影视的项目流程里，客户会拿到三份明确文件：创意脚本、拍摄清单与交付清单。它们让预算、档期和成片形态在开拍前就有共识，也让每一次合作都能留下可复盘的经验。</p>
+        <ul class="check-list">
+          <li>一体化团队：前期策划、现场拍摄、后期母版由同一核心团队负责</li>
+          <li>双母版交付：横屏与竖屏版本同步输出，减少二次裁切成本</li>
+          <li>透明报价：按镜头数与拍摄天数报价，增项提前书面确认</li>
+          <li>快速响应：紧急项目 72 小时内完成策划与勘景安排</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Journal</span>
+        <h2 id="newsTitle">米渃影视资讯与行业观察</h2>
+        <p>这里记录米渃影视近期的项目动态与我们对影视制作的实操观察，内容聚焦拍摄流程、内容趋势与团队方法。</p>
+      </div>
+      <div class="news-list">
+
+        <article class="news-item">
+          <div class="news-date"><strong>02</strong><span>2026.12</span></div>
+          <div>
+            <h3>米渃影视完成冬季品牌微电影第一轮拍摄</h3>
+            <p>本次项目在实景街区与棚内各拍摄两天，米渃影视采用双机位同时记录演员表演与产品细节，为后期剪辑保留更多可用的情绪段落。</p>
+            <button class="reveal-btn" type="button" aria-expanded="false">展开全文</button>
+            <div class="news-more">拍摄期间，摄影组使用柔光箱与反光板控制冬季低角度自然光，避免高光溢出。米渃影视后期团队同步在片场完成素材备份与初步整理，确保隔日即可进入粗剪，整体周期比常规安排压缩了约三天。</div>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-date"><strong>21</strong><span>2026.11</span></div>
+          <div>
+            <h3>广告片拍摄的三个前期准备清单，米渃影视的实操经验</h3>
+            <p>很多项目超预算并非拍摄现场失控，而是前期清单缺项。米渃影视总结了三条最容易被忽略的准备：场景电力、演员档期与版本用途。</p>
+            <button class="reveal-btn" type="button" aria-expanded="false">展开全文</button>
+            <div class="news-more">场景电力决定了灯具数量与拍摄窗口，演员档期决定了剧本能否按场次顺序执行，版本用途则决定了画幅与字幕安全区的设置方式。把这三项在立项阶段写清，米渃影视通常能让现场效率提升三成以上。</div>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-date"><strong>05</strong><span>2026.11</span></div>
+          <div>
+            <h3>米渃影视纪录片项目《山谷四季》进入调色阶段</h3>
+            <p>项目已完成四季素材采集，米渃影视后期团队正在统一光线与色彩基调，让不同季节的镜头在剪辑上保持连续感。</p>
+            <button class="reveal-btn" type="button" aria-expanded="false">展开全文</button>
+            <div class="news-more">调色重点在于把春季的淡绿与秋季的金黄控制在同一色温区间，同时保留山谷晨雾的通透层次。米渃影视采用分层调色流程，先统一整体基调，再针对人物与植被做局部处理，避免画面过度饱和。</div>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-date"><strong>18</strong><span>2026.10</span></div>
+          <div>
+            <h3>短视频制作的栏目化思路：让内容更新更轻松</h3>
+            <p>比起每条都重新策划，米渃影视更建议品牌建立可复用的栏目模板，把创意集中在选题与人物上。</p>
+            <button class="reveal-btn" type="button" aria-expanded="false">展开全文</button>
+            <div class="news-more">栏目模板包括固定开场、统一字幕样式与稳定的机位语言。米渃影视在多个生活方式项目中验证，模板化能把单条内容的制作时间压缩一半，同时让观众在不同期之间形成识别记忆。</div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="cta-band">
+        <div>
+          <h2>需要一个懂流程的影视制作团队？</h2>
+          <p>把项目背景、希望成片时长与投放平台告诉我们，米渃影视会在两个工作日内给出初步创意方向与预算区间。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#contact">提交需求</a>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于米渃影视的常见问题</h2>
+        <p>以下是合作方在咨询时最常提出的问题，覆盖报价、周期与交付形式。若还有其他疑问，欢迎直接联系米渃影视制片组。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">米渃影视的报价方式是怎样构成的？</button>
+          <div class="faq-a">我们按“前期策划 + 拍摄天数 + 后期工作量”三部分拆分报价。拍摄天数通常按半天与全天两种粒度计算，后期则依据成片时长与特效需求单独评估。米渃影视会在报价单中列明每一项内容，任何增项都会提前书面确认。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一条广告片拍摄通常需要多长时间？</button>
+          <div class="faq-a">常规项目从确认脚本到交付成片约三到四周。其中策划与分镜约五天，拍摄一到两天，后期剪辑与调色约八到十天。米渃影视对紧急项目设有快速通道，可在两周内完成交付，但需要提前锁定设备与人员档期。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">米渃影视是否提供横竖屏双版本交付？</button>
+          <div class="faq-a">是的。米渃影视默认交付横屏与竖屏两个母版，并在拍摄阶段就为竖屏预留安全区。这样在社媒平台投放时无需二次裁切，画面构图也不会出现主体被截断的问题。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍摄现场的沟通与客户参与方式是什么？</button>
+          <div class="faq-a">米渃影视在拍摄日会配备现场制片负责对接，客户可随时通过监视器查看画面。重要镜次完成后我们会即时回放确认，避免后期才发现方向偏差。若客户无法到场，我们会在当日收工后发送拍摄日志与精选素材截图。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">纪录片与微电影项目的周期是否更长？</button>
+          <div class="faq-a">会明显更长。纪录片通常需要跟随拍摄对象的生活节奏，米渃影视一般会预留两到六周的拍摄窗口；微电影则取决于剧本复杂度与场景数量。两类项目在立项时我们会给出明确的时间线，并标注关键决策节点。</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contactTitle">联系米渃影视，预约拍摄档期</h2>
+        <p>请尽量提供项目背景、目标成片时长、计划投放平台与期望上线时间，米渃影视制片组会据此匹配合适的导演与摄影团队。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">制片咨询</span>
+            <h3>项目需求对接</h3>
+            <p>邮箱：studio@miruofilm.example<br>工作时间：周一至周六 09:30–19:00</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">拍摄基地</span>
+            <h3>实景与棚拍资源</h3>
+            <p>米渃影视自有小型棚区与合作实景库，可提供家居、办公、街区与自然场景的勘景支持。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">交付保障</span>
+            <h3>成片修改与归档</h3>
+            <p>成片交付后提供两轮修改，原始素材与工程文件按项目周期归档保存，方便后续复用。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>米渃影视</h3>
+        <p>米渃影视是一家专注品牌内容的影视制作公司，业务涵盖微电影制作、广告片拍摄、短视频与纪录片，坚持一体化流程与双母版交付。</p>
+      </div>
+      <div>
+        <h3>服务项目</h3>
+        <ul>
+          <li><a href="#services">微电影制作</a></li>
+          <li><a href="#services">广告片拍摄</a></li>
+          <li><a href="#services">品牌短视频</a></li>
+          <li><a href="#services">纪录片拍摄</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>邮箱：studio@miruofilm.example</li>
+          <li>电话：021-8000 2026</li>
+          <li>地址：创意园区 B 座 3 层</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 米渃影视 · 保留所有权利</span>
+      <span>影视制作公司 · 微电影制作 · 广告片拍摄</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* 作品筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var searchInput = document.getElementById('workSearch');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchQ = !q || kw.indexOf(q) !== -1;
+      var visible = matchCat && matchQ;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    noResult.hidden = shown !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var num = liked ? base + 1 : base;
+      btn.textContent = '👍 ' + num;
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 资讯展开 */
+  document.querySelectorAll('.reveal-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var more = btn.nextElementSibling;
+      if(!more) return;
+      var open = more.classList.toggle('open');
+      btn.textContent = open ? '收起全文' : '展开全文';
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "米渃影视",
+  "alternateName": "Mirror Pictures",
+  "url": "https://www.miruofilm.example/",
+  "description": "米渃影视是一家专注品牌内容的影视制作公司，提供微电影制作、广告片拍摄、短视频与纪录片的一体化制作服务。",
+  "foundingDate": "2016",
+  "areaServed": "中国",
+  "email": "studio@miruofilm.example",
+  "telephone": "021-8000 2026",
+  "knowsAbout": ["影视制作","微电影制作","广告片拍摄","短视频制作","纪录片拍摄"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "studio@miruofilm.example",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "米渃影视官方网站",
+  "url": "https://www.miruofilm.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.miruofilm.example/#works?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
